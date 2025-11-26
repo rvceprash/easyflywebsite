@@ -1,0 +1,18 @@
+/* src/index.css */
+
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text',
+    'Segoe UI', sans-serif;
+  line-height: 1.5;
+  color: #e5e7eb;
+  background-color: #020617;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1d4ed8 0, #020617 60%);
+}
+
+#root {
+  min-height: 100vh;
+}

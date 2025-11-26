@@ -1,0 +1,17 @@
+/* src/App.css */
+
+.app-main {
+  padding-top: 72px; /* space so content isn't under the fixed nav */
+}
+
+.app-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.app-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
