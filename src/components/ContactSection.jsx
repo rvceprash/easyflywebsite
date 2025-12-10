@@ -19,7 +19,7 @@ function ContactSection() {
           <ul className="contact-list">
             <li>
               📧 General &amp; founder contact:{' '}
-              <a href="mailto:reachme@aibigeni.com">reachme@aibigeni.com</a>
+              <a href="mailto:reachme@easyfly.ai">reachme@easyfly.ai</a>
             </li>
             <li>
               🛠 Product &amp; support:{' '}
