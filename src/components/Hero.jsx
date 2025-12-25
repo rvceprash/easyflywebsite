@@ -17,8 +17,7 @@ function Hero() {
 
           <p className="hero-subtitle">
             EasyFly.ai lets travelers search, compare, and book flights through a
-            conversational AI agent — powered by Amadeus, Google Cloud, and Stripe
-            (coming soon).
+            conversational AI agent — powered by Amadeus, Google Cloud, and Stripe.
           </p>
 
           <div className="hero-actions">
@@ -31,7 +30,7 @@ function Hero() {
           </div>
 
           <p className="hero-meta">
-            Built by AIBIGENI, Inc · Product Testing in progress · Pitched at Global AI Summit
+            Built by AIBIGENI, Inc · Live MVP available for early users· Pitched at Global AI Summit
             (Nov 16, 2025)
           </p>
         </div>

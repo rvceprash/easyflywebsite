@@ -24,7 +24,7 @@ function TechSection() {
           <ul className="tech-list">
             <li>Python FastAPI backend</li>
             <li>Deployed to Google Cloud Run</li>
-            <li>Firestore / database planned for persistence</li>
+            <li>Firestore / database  for persistence</li>
           </ul>
         </div>
 
@@ -32,8 +32,8 @@ function TechSection() {
           <h3 className="tech-card-title">Travel &amp; Payments</h3>
           <ul className="tech-list">
             <li>Amadeus flight APIs for search &amp; pricing</li>
-            <li>Stripe integration for checkout (in progress)</li>
-            <li>Future expansion into hotels, cars, experiences</li>
+            <li>Stripe integration for checkout</li>
+            <li>Future expansion into hotels, rentalcars, experiences</li>
           </ul>
         </div>
       </div>

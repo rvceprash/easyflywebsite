@@ -24,7 +24,7 @@ function TeamSection() {
               modern frontend frameworks.
             </li>
             <li>
-              Presented EasyFly.ai at the Global AI Summit (Nov 16, 2025) in
+              Presented EasyFly.ai at the Global AI Summit  in
               Santa Clara, with strong interest from investors and builders.
             </li>
           </ul>

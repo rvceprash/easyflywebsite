@@ -25,7 +25,7 @@ function ProductSection() {
               and better routes suggested automatically.
             </li>
             <li>
-              <strong>Payments (coming soon):</strong> Stripe-based checkout for
+              <strong>Payments :</strong> Stripe-based checkout for
               bookings.
             </li>
             <li>
@@ -40,9 +40,9 @@ function ProductSection() {
             <h3 className="product-card-title">Product Status</h3>
             <ul className="product-list product-list-tight">
               <li>✅ Text-based chatbot working via Google Conversational Agent</li>
-              <li>✅ FastAPI backend on Google Cloud Run (prototype)</li>
+              <li>✅ FastAPI backend on Google Cloud Run </li>
               <li>✅ Amadeus-powered flight search & pricing</li>
-              <li>✅ Stripe integration in progress</li>
+              <li>✅ Stripe Payment processing for bookings</li>
               <li>🔄 B2B API & partner sandbox planned</li>
             </ul>
           </div>
