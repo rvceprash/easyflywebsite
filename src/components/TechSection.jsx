@@ -7,15 +7,37 @@ function TechSection() {
     <Section
       id="tech"
       label="Technology"
-      title="Built on Google Cloud + a modern travel stack"
+      title="Built on Google Cloud with proprietary agent orchestration"
     >
       <div className="tech-grid">
         <div className="tech-card">
           <h3 className="tech-card-title">AI &amp; Conversation</h3>
           <ul className="tech-list">
-            <li>Google Conversational Agent</li>
+            <li>Google Conversational Agent / Dialogflow CX</li>
             <li>Gemini fallback for vague or complex queries</li>
-            <li>Agent-style orchestration of tools and APIs</li>
+            <li>Tool-calling / agent-style orchestration of APIs</li>
+          </ul>
+        </div>
+
+        <div className="tech-card">
+          <h3 className="tech-card-title">Proprietary Technology</h3>
+          <ul className="tech-list">
+            <li>
+              Intent → constraints extraction (cities, dates, flexibility,
+              preferences)
+            </li>
+            <li>
+              Orchestration layer to convert natural language into structured
+              flight searches
+            </li>
+            <li>
+              Ranking + explanation logic to recommend flight options
+              (price/time/constraints)
+            </li>
+            <li>
+              Booking workflow design for consumer + future B2B partner
+              automation
+            </li>
           </ul>
         </div>
 
@@ -23,17 +45,17 @@ function TechSection() {
           <h3 className="tech-card-title">Backend &amp; Infra</h3>
           <ul className="tech-list">
             <li>Python FastAPI backend</li>
-            <li>Deployed to Google Cloud Run</li>
-            <li>Firestore / database  for persistence</li>
+            <li>Deployed on Google Cloud Run</li>
+            <li>Firestore / database for persistence</li>
+            <li>Firebase Auth for user identity</li>
           </ul>
         </div>
 
         <div className="tech-card">
           <h3 className="tech-card-title">Travel &amp; Payments</h3>
           <ul className="tech-list">
-            <li>Amadeus flight APIs for search &amp; pricing</li>
+            <li>Amadeus flight APIs for real-time search &amp; pricing</li>
             <li>Stripe integration for checkout</li>
-            <li>Future expansion into hotels, rentalcars, experiences</li>
           </ul>
         </div>
       </div>

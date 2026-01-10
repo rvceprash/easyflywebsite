@@ -7,52 +7,57 @@ function TeamSection() {
     <Section
       id="team"
       label="Team & company"
-      title="Built by founders at the intersection of AI, cloud, and travel"
+      title="Built by a founder at the intersection of AI, cloud, and travel"
     >
       <div className="team-grid">
         <div className="team-card">
-          <h3 className="team-card-title">Founding team</h3>
+          <h3 className="team-card-title">Founder</h3>
+
           <ul className="team-list">
             <li>
-              <strong>Founders:</strong> Prashanth (Founder) Masters in CS and AI Product Design @ MIT and Sushma
-              (Co-Founder) BS in CS and Analytics @ Harvad, with experience across Humana, Oracle, Infosys,
-              Capgemini, and BrightSprings. 
+              <strong>Prashanth Krishnamurthy</strong> — Founder (Owner)
+              <br />
+              <a
+                href="https://www.linkedin.com/in/prashanth-k-chicago/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn Profile
+              </a>
             </li>
+
             <li>
-              Hands-on with Python, FastAPI, Google Cloud (Cloud Run, Firestore),
-              Dialogflow / Conversational Agent, Amadeus APIs, Firebase, and
-              modern frontend frameworks.
+              Background: Masters in Computer Science, AI product & services from MIT &amp; full-stack
+              systems.
             </li>
+
             <li>
-              Presented EasyFly.ai at the Global AI Summit  in
-              Santa Clara, with strong interest from investors and builders.
+              Built with: Python, FastAPI, Google Cloud (Cloud Run, Firestore),
+              Conversational Agent / Dialogflow, Gemini LLM, Amadeus APIs, Firebase
+              Auth, Stripe.
             </li>
           </ul>
 
-          <p className="team-note">
-            Detailed founder profiles and background are available on LinkedIn and
-            the AIBIGENI company site.
-          </p>
-        </div>
+          <h3 className="team-card-title" style={{ marginTop: 18 }}>
+            Company
+          </h3>
 
-        <div className="team-company">
-          <h3 className="team-company-title">AIBIGENI, Inc</h3>
-          <p className="team-company-text">
-            EasyFly.ai is a product of <strong>AIBIGENI, Inc</strong>, a Delaware
-            C-Corp focused on building AI-native vertical agents across travel,
-            Health&Welness, and other domains.
-          </p>
-
-          <ul className="team-company-list">
-            <li>📍 Based in Louisville, Kentucky (USA)</li>
-            <li>🏛️ Delaware C-Corp</li>
+          <ul className="team-list">
+            <li>
+              🏢 Legal entity: <strong>AIBIGENI, Inc.</strong> (Delaware, USA)
+            </li>
+            <li>
+              🌐 Product domain: <strong>EasyFly.ai</strong>
+            </li>
             <li>📅 Established: 2025</li>
-            <li>🚀 Stage: Testflight/ early partner validation for EasyFly.ai</li>
+            <li>
+              📩 Contact: <strong>reachme@easyfly.ai</strong>
+            </li>
           </ul>
 
           <p className="team-company-text">
-            We are actively engaging investors and early design partners for the
-            EasyFly.ai product.
+            EasyFly.ai is an AI-native, conversational flight booking platform.
+            We are actively engaging early users and design partners.
           </p>
         </div>
       </div>
